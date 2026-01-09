@@ -1,0 +1,9 @@
+{
+  "mysql": {
+    "host": "PANEL_VPS_IP",
+    "port": 3306,
+    "database": "panel_db",
+    "user": "panel_user",
+    "password": "panel_password"
+  }
+}
